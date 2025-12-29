@@ -1,0 +1,43 @@
+﻿Public Class evaluacionDATOSGLOBALES
+    Public Property numero() As String
+    Public Property provincia() As String
+    Public Property unidadejec() As String
+    Public Property departamento() As String
+    Public Property jefedepartamento() As String
+    Public Property jefedesoporte() As String
+    Public Property tecnicoeva() As String
+    Public Property fecha() As String
+    Public Property activo1() As String
+    Public Property activo2() As String
+    Public Property activo3() As String
+    Public Property activo4() As String
+    Public Property activo5() As String
+    Public Property Descripcion1() As String
+    Public Property Descripcion2() As String
+    Public Property Descripcion3() As String
+    Public Property Descripcion4() As String
+    Public Property Descripcion5() As String
+    Public Property marca1() As String
+    Public Property marca2() As String
+    Public Property marca3() As String
+    Public Property marca4() As String
+    Public Property marca5() As String
+    Public Property serie1() As String
+    Public Property serie2() As String
+    Public Property serie3() As String
+    Public Property serie4() As String
+    Public Property serie5() As String
+    Public Property modelo1() As String
+    Public Property modelo2() As String
+    Public Property modelo3() As String
+    Public Property modelo4() As String
+    Public Property modelo5() As String
+    Public Property condicion1() As String
+    Public Property condicion2() As String
+    Public Property condicion3() As String
+    Public Property condicion4() As String
+    Public Property condicion5() As String
+    Public Property detalle() As String
+    Public Property UserID() As String
+
+End Class
